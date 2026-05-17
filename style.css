@@ -1,0 +1,42 @@
+.rubic {
+  font-family: "Rubik Spray Paint", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+    margin: 400px;
+    text-align: center;
+    font-size: 100px;
+    color: white;
+    font: 'rubic';
+}
+
+p {
+    float: left;
+    font-size: 25px;
+    color: white;
+}
+
+div {
+    text-align: center;
+    color: white;
+}
+
+body {
+    background-image: url('stars.gif');
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+html {
+  overflow-y: scroll;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: url('TungTung.png'), auto;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
